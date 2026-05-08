@@ -1,6 +1,6 @@
 import Image from "next/image"
 
-import { Button } from "@/components/ui/button"
+import { ContactReveal } from "@/components/contact-reveal"
 import { Separator } from "@/components/ui/separator"
 
 export default function Page() {
@@ -11,26 +11,19 @@ export default function Page() {
           <p className="text-xl font-semibold tracking-normal sm:text-2xl">
             unilogic
           </p>
-          <Button variant="outline" size="lg">
-            CTA
-          </Button>
+          <ContactReveal />
         </header>
 
-        <div className="grid min-w-0 flex-1 items-center gap-6 py-6 md:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)] md:gap-16 md:py-10 lg:px-20">
-          <div className="mx-auto flex w-full max-w-[19rem] min-w-0 flex-col gap-6 sm:max-w-xl md:mx-0">
-            <h1 className="text-3xl leading-tight font-semibold tracking-normal text-balance text-foreground sm:text-5xl lg:text-6xl">
-              Lorem ipsum dolor sit amet
+        <div className="mx-auto grid w-full max-w-5xl min-w-0 flex-1 items-center gap-6 py-6 md:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)] md:gap-16 md:py-10">
+          <div className="mx-auto flex w-full max-w-[19rem] min-w-0 flex-col gap-5 sm:max-w-xl md:mx-0 md:gap-6">
+            <h1 className="text-3xl leading-tight font-semibold tracking-normal text-balance text-foreground sm:text-5xl lg:text-[3.5rem]">
+              Modern IT, IoT &amp; marketing delivery for government projects.
             </h1>
-            <div className="flex flex-col gap-4 text-base leading-7 text-muted-foreground sm:text-lg">
-              <p>
-                Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                labore et dolore magna aliqua.
-              </p>
-              <p>
-                Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                laboris nisi ut aliquip ex ea commodo consequat.
-              </p>
-            </div>
+            <p className="text-base leading-7 text-muted-foreground sm:text-lg">
+              Unilogic works exclusively with South African government entities.
+              We are small by design, focused in execution, and built around one
+              simple standard: competence.
+            </p>
           </div>
 
           <figure className="relative mx-auto aspect-[4/5] w-full max-w-[16rem] overflow-hidden rounded-lg border border-border bg-muted sm:max-w-[22rem] md:max-w-[26rem]">
@@ -47,7 +40,9 @@ export default function Page() {
 
         <footer className="mx-auto flex w-full max-w-5xl flex-col items-center gap-3 pb-1">
           <Separator />
-          <p className="text-sm font-medium text-muted-foreground">footer</p>
+          <p className="text-center text-sm font-medium text-muted-foreground">
+            IT · IoT · Marketing · Public-sector projects
+          </p>
         </footer>
       </section>
     </main>
