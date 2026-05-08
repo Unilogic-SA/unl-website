@@ -5,8 +5,8 @@ import { Separator } from "@/components/ui/separator"
 
 export default function Page() {
   return (
-    <main className="min-h-svh bg-background p-3 sm:p-5">
-      <section className="mx-auto flex min-h-[calc(100svh-1.5rem)] max-w-[112rem] flex-col rounded-xl bg-background px-4 py-3 sm:min-h-[calc(100svh-2.5rem)] sm:px-8 sm:py-8">
+    <main className="min-h-svh bg-background p-3 sm:p-4">
+      <section className="mx-auto flex min-h-[calc(100svh-1.5rem)] max-w-[112rem] flex-col rounded-xl bg-background px-4 py-3 sm:min-h-[calc(100svh-2rem)] sm:px-8 sm:py-5">
         <header className="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 rounded-lg border border-border bg-card px-4 py-2.5 sm:px-6">
           <p className="text-xl font-semibold tracking-normal sm:text-2xl">
             unilogic
@@ -14,19 +14,19 @@ export default function Page() {
           <ContactReveal />
         </header>
 
-        <div className="mx-auto grid w-full max-w-5xl min-w-0 flex-1 items-center gap-6 py-6 md:grid-cols-[minmax(0,1fr)_minmax(18rem,26rem)] md:gap-16 md:py-10">
-          <div className="mx-auto flex w-full max-w-[19rem] min-w-0 flex-col gap-5 sm:max-w-xl md:mx-0 md:gap-6">
-            <h1 className="text-3xl leading-tight font-semibold tracking-normal text-balance text-foreground sm:text-5xl lg:text-[3.5rem]">
+        <div className="mx-auto grid w-full max-w-5xl min-w-0 flex-1 items-center gap-7 py-6 md:grid-cols-[minmax(0,1fr)_minmax(18rem,25rem)] md:gap-14 md:py-8">
+          <div className="mx-auto flex w-full max-w-[19rem] min-w-0 flex-col gap-4 sm:max-w-[32rem] md:mx-0 md:gap-5">
+            <h1 className="max-w-[11.5em] text-[2rem] leading-[1.08] font-semibold tracking-normal text-balance text-foreground sm:text-[2.75rem] lg:text-5xl">
               Modern IT, IoT &amp; marketing delivery for government projects.
             </h1>
-            <p className="text-base leading-7 text-muted-foreground sm:text-lg">
+            <p className="max-w-[34rem] text-[0.95rem] leading-7 text-muted-foreground sm:text-base">
               Unilogic works exclusively with South African government entities.
               We are small by design, focused in execution, and built around one
               simple standard: competence.
             </p>
           </div>
 
-          <figure className="relative mx-auto aspect-[4/5] w-full max-w-[16rem] overflow-hidden rounded-lg border border-border bg-muted sm:max-w-[22rem] md:max-w-[26rem]">
+          <figure className="relative mx-auto aspect-[4/5] w-full max-w-[16rem] overflow-hidden rounded-lg border border-border bg-muted sm:max-w-[21rem] md:max-w-[25rem]">
             <Image
               src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
               alt="Placeholder workspace"

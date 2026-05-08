@@ -127,3 +127,21 @@
     @apply font-sans;
     }
 }
+
+@keyframes contact-confetti {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(0deg) scale(0.7);
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(
+        calc(-50% + var(--contact-confetti-x)),
+        calc(-50% + var(--contact-confetti-y))
+      )
+      rotate(var(--contact-confetti-rotate)) scale(0.35);
+  }
+}
