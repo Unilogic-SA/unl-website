@@ -96,6 +96,7 @@ export function ContactReveal() {
         variant="outline"
         size="lg"
         aria-expanded={isRevealed}
+        data-umami-event="CTA Get in touch"
         onClick={revealEmail}
       >
         Get in touch
