@@ -90,10 +90,9 @@ export function ContactReveal() {
   return (
     <div
       ref={wrapRef}
-      className="relative flex min-w-0 items-center justify-end gap-3"
+      className="relative flex min-w-0 shrink-0 items-center justify-end gap-3"
     >
       <Button
-        variant="outline"
         size="lg"
         aria-expanded={isRevealed}
         data-umami-event="CTA Get in touch"
